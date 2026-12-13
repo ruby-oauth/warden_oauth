@@ -11,6 +11,7 @@ template_state:
     - ".git-hooks/commit-msg"
     - ".git-hooks/commit-subjects-goalie.txt"
     - ".git-hooks/prepare-commit-msg"
+    - ".github/COPILOT_INSTRUCTIONS.md"
     - ".github/copilot_instructions.md"
     - ".github/workflows/auto-assign.yml"
     - ".github/workflows/coverage.yml"
@@ -44,6 +45,7 @@ template_state:
     - ".rubocop_gradual.lock"
     - ".simplecov"
     - ".structuredmerge/kettle-jem.yml"
+    - ".yardopts"
     - AGENTS.md
     - Appraisal.root.gemfile
     - Appraisals
