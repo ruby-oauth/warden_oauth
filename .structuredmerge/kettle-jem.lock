@@ -8,6 +8,7 @@ template_state:
     last_entry_date: '2026-12-17'
   maintenance_changelog:
     kettle-jem/template:
+    - ".duel.rb"
     - ".git-hooks/commit-msg"
     - ".git-hooks/commit-subjects-goalie.txt"
     - ".git-hooks/prepare-commit-msg"
@@ -22,6 +23,8 @@ template_state:
     - ".github/workflows/license-eye.yml"
     - ".github/workflows/locked_deps.yml"
     - ".github/workflows/opencollective.yml"
+    - ".github/workflows/perf-comment.yml"
+    - ".github/workflows/perf.yml"
     - ".github/workflows/platforms.yml"
     - ".github/workflows/ruby-2.4.yml"
     - ".github/workflows/ruby-2.5.yml"
@@ -58,6 +61,7 @@ template_state:
     - SECURITY.md
     - bin/kettle-rebase
     - bin/turbo_tests2
+    - duel/boot_duel.rb
     - gemfiles/current.gemfile
     - gemfiles/head.gemfile
     - gemfiles/modular/benchmark/vHEAD.gemfile
